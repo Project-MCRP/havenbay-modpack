@@ -1,29 +1,54 @@
 # Minecraft Roleplay – Modpack
 
-Modpack für den privaten deutschen Roleplay-Server (Stadt-RP in Kryo, Closed Alpha).
+Modpack für den privaten deutschen Roleplay-Server (Stadt-RP in Kryo, Closed Alpha). Mitspielen geht nur nach Antrag im Discord (#mitspielen).
 
-## Installation (Prism Launcher)
-1. Prism Launcher installieren: https://prismlauncher.org
-2. „Instanz hinzufügen“ → „Importieren“ → diesen Link einfügen:
-   `https://raw.githubusercontent.com/JaHollTV/mcrp-modpack/main/rp-neu.mrpack`
-3. Instanz starten. Der Server ist schon in der Serverliste eingetragen.
+Du brauchst **Minecraft Java Edition** (gekauftes Konto) und einen Launcher. Am besten nimmst du **Prism Launcher**, denn nur dort (und in MultiMC) aktualisiert sich das Modpack von selbst.
 
-Alternativ geht auch die Modrinth App („Datei importieren“ mit der heruntergeladenen `rp-neu.mrpack`).
+## Prism Launcher (empfohlen, Auto-Update)
+1. Prism installieren: https://prismlauncher.org und mit dem Microsoft-Konto anmelden.
+2. **Instanz hinzufügen** → links **Importieren** → diesen Link einfügen → OK:
+   `https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/rp-neu-prism.zip`
+3. Instanz starten. Beim ersten Start installiert ein kleines Fenster das Modpack. Optionale Mods einfach angehakt lassen. Fragt Prism nach Java, wähle „automatisch herunterladen“ (Java 25).
+4. Mehrspieler → **„Minecraft Roleplay“**.
 
-Mitspielen geht nur nach Antrag im Discord (#mitspielen).
+Updates kommen von selbst bei jedem Start. Sagt der Server „Modpack veraltet“, starte das Spiel einfach neu. Deine Tasten und Serverliste bleiben dabei erhalten.
+
+## MultiMC
+Wie Prism: **Instanz hinzufügen** → **Aus Zip importieren** → gleicher Link. Unterschiede:
+- Java 25 musst du selbst installieren (z. B. Adoptium Temurin 25) und in MultiMC auswählen.
+- Fehlt das Auto-Update, prüf unter Instanz bearbeiten → Einstellungen → Eigene Befehle den Pre-Launch-Befehl. Er muss so lauten:
+  `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/packwiz/pack.toml`
+
+Mit MultiMC ist das Modpack noch nicht getestet.
+
+## Modrinth App (ohne Auto-Update)
+1. `rp-neu.mrpack` herunterladen: `https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/rp-neu.mrpack`
+2. Links **+** → **Aus Datei importieren** → Datei wählen → Installieren.
+
+**Update:** Die neue `rp-neu.mrpack` wieder importieren. Vorher `options.txt` sichern, wenn du Tasten geändert hast.
+
+## Andere Launcher
+- **ATLauncher, GDLauncher:** nicht getestet. Kann dein Launcher eine `.mrpack`-Datei importieren, geht es wie bei der Modrinth App, aber ohne Auto-Update.
+- **CurseForge App:** geht nicht. Sie kann keine `.mrpack` öffnen, und unsere Mods liegen auf Modrinth, nicht auf CurseForge. Bitte nimm Prism.
 
 ## Inhalt
-- `rp-neu.mrpack`: immer die aktuelle Version
-- `versionen/`: ältere Stände
+- `rp-neu-prism.zip`: Prism/MultiMC-Instanz (Auto-Update über packwiz)
+- `packwiz/`: das Modpack für das Auto-Update (`pack.toml`, `index.toml`, `mods/`)
+- `rp-neu.mrpack`: immer die aktuelle Version für die Modrinth App
+- `versionen/`: ältere `.mrpack`-Stände
 
 ## Versionen
-| Version | Datum | Änderung | sha256 |
+| Version | Datum | Änderung | sha256 (`.mrpack`) |
 |---|---|---|---|
+| 0.7.0 | 27.11.2026 | Auto-Update für Prism/MultiMC (packwiz). rp-client meldet dem Server seine Version | `8b3593c73150c9d9ff34cbee74d645549d645580b7a8f97ba91868c152f33975` |
 | 0.6.2 | 27.11.2026 | Server „Minecraft Roleplay“ (`rp.jaholl.de`) in der Serverliste eingetragen | `482ea8768c6ee58a705c1f0b03b5b8fcdff5dba0e62828307368144b1682400c` |
 | 0.6.1 | 27.11.2026 | Suchscheinwerfer-Taste `^` (Mac `<`), LambDynamicLights optional | `4e5ccd234d95f45b84dd29292e72f19dacbd305956f2566402b6cc59cda73add` |
 
-Fremde Mods (Fabric API, Simple Voice Chat, Sodium u. a.) sind im Pack **nicht enthalten**, sondern nur als Download-Link auf Modrinth eingetragen; der Launcher lädt sie dort direkt. Es gelten deren Lizenzen.
+## Lizenzen und Datenschutz
+Fremde Mods (Fabric API, Simple Voice Chat, Sodium u. a.) sind im Pack **nicht enthalten**, sondern nur als Download-Link auf Modrinth eingetragen. Der Launcher lädt sie dort direkt, es gelten deren Lizenzen.
 
-Die eigenen Mods `rp-client` und `rp-emotes` sind für die Nutzung auf diesem Server bestimmt. Alle Rechte vorbehalten; Weitergabe oder Nutzung auf anderen Servern nur mit Erlaubnis.
+Die eigenen Mods `rp-client` und `rp-emotes` sind für die Nutzung auf diesem Server bestimmt. Alle Rechte vorbehalten. Weitergabe oder Nutzung auf anderen Servern nur mit Erlaubnis.
+
+Die Prism-Zip enthält `packwiz-installer-bootstrap.jar` (MIT-Lizenz, https://github.com/packwiz/packwiz-installer-bootstrap; Lizenztext liegt daneben). Beim Start fragt der Launcher GitHub und Modrinth nach Updates. Dabei sehen diese Dienste deine IP-Adresse. Mehr dazu in #datenschutz.
 
 Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.
