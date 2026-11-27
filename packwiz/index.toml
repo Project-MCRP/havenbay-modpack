@@ -1,0 +1,74 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "39221dd62a80fadb19d1486baaaf194393a660b0f72389f155960450afda34cf"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "bf4c261510bb37e6bb0399015bec8578d9ab158cd12c12e1957b749b0e97171a"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "86728cbc57c7646bb6d7d5838e65187e5335b319172e6dee8e78a455ffe02f40"
+metafile = true
+
+[[files]]
+file = "mods/grapheneui.pw.toml"
+hash = "b8bd40764c88d9e56b28844c6e947eb1f8aa185a68fce3c1abb501930fcb88a8"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "a539a8b3455b8ac9ba2012bc0b4f566b8108b83b2d19e998ff914db6e03e6b8d"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "7ec553b017a9c6b9611954835554720ba60b82fbcd593f049f2366ff876b13c8"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "dcd08717c56a4febca908f34e1f2e49c9f7eea196022e65646f229700d70fdaa"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "fac14a498da7bad9cc490a95fa406759cad62c5f623482ec9a89df83cf6fffb4"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib.pw.toml"
+hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
+metafile = true
+
+[[files]]
+file = "mods/rp-client-0.38.0.jar"
+hash = "24c39840f1e386add3c677112d30d08bee490c218b77481686e5ce88bdd54c9a"
+
+[[files]]
+file = "mods/rp-emotes-0.9.0.jar"
+hash = "2b09778deb0ddee3dba2e8487b5077a3f91d77f7770c0b9ca46fec55c34b1bed"
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "8f7ea609551a10150a2112c1c7e10ae05ebb560cb2ecc7008b8f99745acdbc0b"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "89176a25dcc75337dcd288010f90059eac2b4fce0425cfa11142253217b0c174"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "20efc8a6d22d935bb87ba0f5b9c813ccbfaf6c4874ccdc294c84e5f70eedb3ca"
+preserve = true
+
+[[files]]
+file = "servers.dat"
+hash = "4702f149ee53fce6bb388c5830596f088035322d488c1e56d30072856845544d"
+preserve = true

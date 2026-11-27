@@ -1,0 +1,13 @@
+name = "Graphene"
+filename = "graphene-2.4.0-fabric-26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qcWo0K8f/versions/40ISDpwc/graphene-2.4.0-fabric-26.2.jar"
+hash-format = "sha512"
+hash = "a19162b04bcec24fa6291ae2b15e810ceadcf22c5088610c89b7564ba50ac923814d6be44f721a1667e2a4d4871d60effc9dfab8b2977de8d32d0eb335ef3110"
+
+[update]
+[update.modrinth]
+mod-id = "qcWo0K8f"
+version = "40ISDpwc"
