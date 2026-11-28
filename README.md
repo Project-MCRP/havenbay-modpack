@@ -40,6 +40,7 @@ Mit MultiMC ist das Modpack noch nicht getestet.
 ## Versionen
 | Version | Datum | Änderung | sha256 (`.mrpack`) |
 |---|---|---|---|
+| 0.7.8 | 28.11.2026 | Inventar mit Ausrüstungs-Slots, Dokumente-App im Darkpad, größere Kofferräume, Langwaffen-Holstern (rp-client 0.47.0, rp-emotes 0.13.2) | `be9eb464f0c4faa219cc1334c07ec36635cfdda20da6cb047cd94375b9e1d289` |
 | 0.7.7 | 28.11.2026 | Kleinfixes (Arzt-Ansicht, Ablegen, Darkpad), Pack-Version als Marker-Mod `rp-modpack` (rp-client 0.46.1, rp-emotes 0.13.0) | `af9fd633f49e7efd99f965473d3c0cc4d5c72d48848cb7b8cd5fdfc9e15cae79` |
 | 0.7.6 | 28.11.2026 | Arzt-Untersuchung, Ablegen statt Wegwerfen, Funkgerät an der Brust, Modpack-Prüfung beim Verbinden (rp-client 0.45.0, rp-emotes 0.12.0) | `bfc02cbed2d47082f80ea7c47d90893b78ddf49422461bf80dafcc266cbfb082` |
 | 0.7.0 | 27.11.2026 | Auto-Update für Prism/MultiMC (packwiz). rp-client meldet dem Server seine Version | `297c3a6f0dec97a4c7c323157034b9be98b5bbf46790ee4618e42e7f391677bb` |
