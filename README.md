@@ -40,6 +40,7 @@ Mit MultiMC ist das Modpack noch nicht getestet.
 ## Versionen
 | Version | Datum | Änderung | sha256 (`.mrpack`) |
 |---|---|---|---|
+| 0.7.6 | 28.11.2026 | Arzt-Untersuchung, Ablegen statt Wegwerfen, Funkgerät an der Brust, Modpack-Prüfung beim Verbinden (rp-client 0.45.0, rp-emotes 0.12.0) | `bfc02cbed2d47082f80ea7c47d90893b78ddf49422461bf80dafcc266cbfb082` |
 | 0.7.0 | 27.11.2026 | Auto-Update für Prism/MultiMC (packwiz). rp-client meldet dem Server seine Version | `297c3a6f0dec97a4c7c323157034b9be98b5bbf46790ee4618e42e7f391677bb` |
 | 0.6.2 | 27.11.2026 | Server „Minecraft Roleplay“ (`rp.jaholl.de`) in der Serverliste eingetragen | `482ea8768c6ee58a705c1f0b03b5b8fcdff5dba0e62828307368144b1682400c` |
 | 0.6.1 | 27.11.2026 | Suchscheinwerfer-Taste `^` (Mac `<`), LambDynamicLights optional | `4e5ccd234d95f45b84dd29292e72f19dacbd305956f2566402b6cc59cda73add` |
