@@ -20,7 +20,7 @@ key_key.rp-client.vehicle.blinker_left:key.keyboard.left
 key_key.rp-client.vehicle.blinker_right:key.keyboard.right
 key_key.rp-client.vehicle.hazard:key.keyboard.down
 key_key.rp-client.vehicle.model:key.keyboard.u
-key_key.rp-client.vehicle.trunk:key.keyboard.i
+key_key.rp-client.charakter_menu:key.keyboard.i
 key_key.rp-client.vehicle.flight_mode:key.keyboard.unknown
 key_key.rp-client.vehicle.speed_limit:key.keyboard.up
 key_key.rp-client.vehicle.light:key.keyboard.y
@@ -29,6 +29,7 @@ key_key.rp-client.vehicle.horn:key.keyboard.h
 key_key.rp-client.vehicle.yaw_left:key.keyboard.z
 key_key.rp-client.vehicle.yaw_right:key.keyboard.c
 key_key.rp-client.vehicle.searchlight:key.keyboard.grave.accent
+key_key.rp-client.fahrzeug_kamera_abstand:key.keyboard.unknown
 key_key.rp-emotes.hands_up:key.keyboard.k
 key_key.rp-emotes.wave:key.keyboard.unknown
 key_key.rp-emotes.arms_crossed:key.keyboard.unknown

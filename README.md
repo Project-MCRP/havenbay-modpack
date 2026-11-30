@@ -40,6 +40,7 @@ Mit MultiMC ist das Modpack noch nicht getestet.
 ## Versionen
 | Version | Datum | Änderung | sha256 (`.mrpack`) |
 |---|---|---|---|
+| 0.11.0 | 30.11.2026 | Neue Lebensanzeige über der Hotbar (Hunger, Energie, Ausdauer), Charakter-Menü (Taste I), Funkgerät-Overlay, sichtbare Verbände, Blaulicht und Scheinwerfer an Fahrzeugen, Feuer- und Raucheffekte, bessere Fahrzeug-Kamera (Taste Punkt), neue Kletter-Animationen (rp-client 0.105.0, rp-emotes 0.15.0) | `df83b98fc68ec85d01bf6c31949d1cd7cb13d0fb542c1125eaa93c28ef7985ab` |
 | 0.10.0 | 28.11.2026 | Darkpad-Kacheln Gesetze, Fähigkeiten und Hotelzimmer (rp-client 0.71.0, rp-emotes 0.13.2) | `c2f3a7e05f5257fcec6655d17c1bfc1c84e4edc28c39f2d320d1a775eb20d7b5` |
 | 0.9.0 | 28.11.2026 | Casino-Tischansicht, Darkpad-Kachel Karriere, Rucksack-Platz, Wetter und Schnee, Rausch-Effekte, Leitstelle, Fristen bei Aufträgen, flüssigere Minimap (rp-client 0.68.0, rp-emotes 0.13.2) | `3f523179036efa91e12ba0ed9127f1974d22c4bbb6f75241666ccef343eb1848` |
 | 0.8.0 | 28.11.2026 | Neue Overlay-Menüs im Hafenstein-Stil (Bank, Shop, Auswahl), Kleinfixes im Darkpad und R-Menü, Währung Dollar (rp-client 0.58.2, rp-emotes 0.13.2) | `c7e5dc04572f863af27d9c5fdd4980533d228c982eb5af83f6d95c3b9a94cc0b` |
