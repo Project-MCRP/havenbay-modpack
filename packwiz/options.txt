@@ -1,5 +1,5 @@
 version:4903
-renderDistance:12
+renderDistance:16
 simulationDistance:10
 entityDistanceScaling:1.0
 pauseOnLostFocus:false
