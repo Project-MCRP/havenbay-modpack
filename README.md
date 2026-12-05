@@ -58,6 +58,8 @@ Mit MultiMC ist das Modpack noch nicht getestet.
 ## Lizenzen und Datenschutz
 Fremde Mods (Fabric API, Simple Voice Chat, Sodium u. a.) sind im Pack **nicht enthalten**, sondern nur als Download-Link auf Modrinth eingetragen. Der Launcher lädt sie dort direkt, es gelten deren Lizenzen.
 
+**Optionale Shader (Standard aus):** Iris Shaders 1.11.4 (https://modrinth.com/mod/iris, LGPL-3.0-only, nur als Link) und das Shaderpack MakeUp - Ultra Fast 9.6b von KDXavier (https://modrinth.com/shader/makeup-ultra-fast-shaders, https://github.com/javiergcim/MakeUpUltraFast, Lizenz LGPL-3.0-or-later, Quelltext liegt im Zip). Das Zip wird unverändert vom Launcher bei Modrinth geladen. Lizenztext und Credits des Shaderpacks liegen unter `lizenzen/`. Unsere festen Einstellungen stehen in `packwiz/shaderpacks/MakeUp-UltraFast-9.6b.zip.txt`, die Voreinstellung (Shader aus) in `packwiz/config/iris.properties`. Einschalten: Optionen, Videoeinstellungen, Shader-Pakete.
+
 Die eigenen Mods `rp-client` und `rp-emotes` sind für die Nutzung auf diesem Server bestimmt. Alle Rechte vorbehalten. Weitergabe oder Nutzung auf anderen Servern nur mit Erlaubnis.
 
 Die Prism-Zip enthält `packwiz-installer-bootstrap.jar` (MIT-Lizenz, https://github.com/packwiz/packwiz-installer-bootstrap; Lizenztext liegt daneben). Beim Start fragt der Launcher GitHub und Modrinth nach Updates. Dabei sehen diese Dienste deine IP-Adresse. Mehr dazu in #datenschutz.

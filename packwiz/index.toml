@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/iris.properties"
+hash = "804ce6061ac1de0aa63aadb4d1058f8e654e595db43e8d4bbddd86f9133e595b"
+preserve = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "39221dd62a80fadb19d1486baaaf194393a660b0f72389f155960450afda34cf"
 metafile = true
@@ -23,6 +28,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a539a8b3455b8ac9ba2012bc0b4f566b8108b83b2d19e998ff914db6e03e6b8d"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "a5bbf7d1027c4c2490926c91e7fa7bc4a8e4430d3376fb1bec6d09dba1e75848"
 metafile = true
 
 [[files]]
@@ -81,3 +91,13 @@ preserve = true
 file = "servers.dat"
 hash = "4702f149ee53fce6bb388c5830596f088035322d488c1e56d30072856845544d"
 preserve = true
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.txt"
+hash = "fe1f5261b2f61197747840e150d5408195504947d690a9412d0ce03749da8454"
+preserve = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast.pw.toml"
+hash = "f6b6a3487599f3e24772f5fec79775e0052ae1ae8e79a10ac749298e773ac553"
+metafile = true
