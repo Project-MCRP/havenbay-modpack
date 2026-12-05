@@ -46,8 +46,8 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.151.0.jar"
-hash = "2b136368714f9d3468bc0fc3d4e452665128c0e0f130d0b96218ee2aba32fc61"
+file = "mods/rp-client-0.156.0.jar"
+hash = "682a88edfed056f8f5935ed068addeb8d1d2f067d1b9455fa4db1a979a7ed9fb"
 
 [[files]]
 file = "mods/rp-emotes-0.15.0.jar"
@@ -55,7 +55,7 @@ hash = "3093ec6f8e40acd8698b855117644db8b6a39449eb95b9e5440feb7caaebfd0b"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "484abb251f9ca547b92ccffb032e79ac8883a1ea96a2aa297f54052d78435109"
+hash = "72aa9dcd741c489175785c407f7542892264f9211a4a9e95d5bd05f1547b13fd"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
@@ -65,6 +65,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "89176a25dcc75337dcd288010f90059eac2b4fce0425cfa11142253217b0c174"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "c37759fe7416251640c61263b53ae3111739e5f5e11be633debb91a16ec3bbec"
 metafile = true
 
 [[files]]
