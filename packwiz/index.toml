@@ -56,8 +56,8 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.167.0.jar"
-hash = "e794b082a6f3d87d3f2151cb76a312d510bc8afc2fd5dd9ab0b8cd0fd80b8258"
+file = "mods/rp-client-0.168.1.jar"
+hash = "f5171a3d2a6becef260384b360dfd127115e394348e9819342c0c834bbd5c104"
 
 [[files]]
 file = "mods/rp-emotes-0.15.1.jar"
@@ -84,7 +84,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "72ada8c64360ec161acae76b93a7f7375fb93c665d51f17a2b6306cbe0eb8b25"
+hash = "1263da5e3c3d4aed4b38def44a063618b8a1a3631f44f37946989ddcd5022883"
 preserve = true
 
 [[files]]
