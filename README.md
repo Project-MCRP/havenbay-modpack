@@ -40,6 +40,7 @@ Mit MultiMC ist das Modpack noch nicht getestet.
 ## Versionen
 | Version | Datum | Änderung | sha256 (`.mrpack`) |
 |---|---|---|---|
+| 0.20.0 | 06.12.2026 | Die Immobilien-App im Darkpad zeigt die Parzellenkarte, Mieten und den Umzug mit Übergang. Dazu kommen das Radialmenü per Ziffernblock, ein Trefferbild am Schießstand, Positionslichter an Hubschraubern und Booten, Mitneigen in Kurven mit Kamera, Schlüssel teilen per Personenwahl und ein aufgeräumtes Pausemenü mit „Hilfe & Support“ (rp-client 0.187.0) | `77d63d0131cfcb018a7cf46d14ffd939d4c4dceae645e042d98d2d21343c8feb` |
 | 0.19.0 | 06.12.2026 | In der Darkpad-App „Firma“ lädst du Personen mit Kontonummer, Telefonnummer oder RP-Namen ein; passen mehrere Personen, wählst du sie aus einer Liste aus (rp-client 0.175.0) | `1c6a231b090cbb785a4b8ca29e775e2689a9d46ab92438574852dcfab773979c` |
 | 0.18.0 | 05.12.2026 | Im Darkpad gibt es die App „Firma“: Name, Nummer und Konto für Inhaber und Prokura, Mitglieder und Telefondienst (rp-client 0.172.0) | `e70be6649c2d02ba96421aa5dc703483618f75830741f1b4845e435df3d4666e` |
 | 0.17.0 | 05.12.2026 | Fahrzeuge fühlen sich ruhiger an: Mitfahrende neigen sich mit dem Fahrzeug, der Körper dreht sich weicher, die eigene Sirene ist im Fahrzeug gedämpft, Tastennamen sind kürzer, Hitbox-Namensschilder entfallen. Flugzeuge haben Positionslichter, Ampeln leuchten sichtbar (rp-client 0.171.0, rp-emotes 0.15.2) | `dcfaa1617fb44f867dbe0a40ed4f824aa9b22bf91fecdf7c445c9c175fcbed31` |
