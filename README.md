@@ -7,7 +7,7 @@ Du brauchst **Minecraft Java Edition** (gekauftes Konto) und einen Launcher. Am 
 ## Prism Launcher (empfohlen, Auto-Update)
 1. Prism installieren: https://prismlauncher.org und mit dem Microsoft-Konto anmelden.
 2. **Instanz hinzufügen** → links **Importieren** → diesen Link einfügen → OK:
-   `https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/rp-neu-prism.zip`
+   `https://raw.githubusercontent.com/Project-MCRP/havenbay-modpack/main/rp-neu-prism.zip`
 3. Instanz starten. Beim ersten Start installiert ein kleines Fenster das Modpack. Optionale Mods einfach angehakt lassen. Fragt Prism nach Java, wähle „automatisch herunterladen“ (Java 25).
 4. Mehrspieler → **„Minecraft Roleplay“**.
 
@@ -17,12 +17,12 @@ Updates kommen von selbst bei jedem Start. Sagt der Server „Modpack veraltet�
 Wie Prism: **Instanz hinzufügen** → **Aus Zip importieren** → gleicher Link. Unterschiede:
 - Java 25 musst du selbst installieren (z. B. Adoptium Temurin 25) und in MultiMC auswählen.
 - Fehlt das Auto-Update, prüf unter Instanz bearbeiten → Einstellungen → Eigene Befehle den Pre-Launch-Befehl. Er muss so lauten:
-  `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/packwiz/pack.toml`
+  `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Project-MCRP/havenbay-modpack/main/packwiz/pack.toml`
 
 Mit MultiMC ist das Modpack noch nicht getestet.
 
 ## Modrinth App (ohne Auto-Update)
-1. `rp-neu.mrpack` herunterladen: `https://raw.githubusercontent.com/Project-MCRP/mcrp-modpack/main/rp-neu.mrpack`
+1. `rp-neu.mrpack` herunterladen: `https://raw.githubusercontent.com/Project-MCRP/havenbay-modpack/main/rp-neu.mrpack`
 2. Links **+** → **Aus Datei importieren** → Datei wählen → Installieren.
 
 **Update:** Die neue `rp-neu.mrpack` wieder importieren. Vorher `options.txt` sichern, wenn du Tasten geändert hast.
