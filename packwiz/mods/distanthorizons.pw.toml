@@ -1,0 +1,18 @@
+name = "Distant Horizons"
+filename = "DistantHorizons-3.4.1-26.2-fabric-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/P7LAZZ88/DistantHorizons-3.4.1-26.2-fabric-neoforge.jar"
+hash-format = "sha512"
+hash = "fc35067a742499357b4f2d50cc7888a9c2b64e8f9f3f8198ab4ae7e5f471fd1f5735e2fcfbe46c37571d458483ccde5dfdb2960e3a81e2c6cf8cb35a47293e53"
+
+[option]
+optional = true
+default = false
+description = "Optional: ferne Landschaft als vereinfachte Blöcke (LGPL-3.0, Standard aus, Test). Startwerte niedrig. Einschalten: Mod anhaken"
+
+[update]
+[update.modrinth]
+mod-id = "uCdwusMi"
+version = "P7LAZZ88"

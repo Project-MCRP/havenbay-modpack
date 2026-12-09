@@ -1,9 +1,19 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "579f9478f3de38c4fcf20904a4e9f3ffe16634269fa6991854a61600b0523ed5"
+preserve = true
+
+[[files]]
 file = "config/iris.properties"
 hash = "804ce6061ac1de0aa63aadb4d1058f8e654e595db43e8d4bbddd86f9133e595b"
 preserve = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "cdf35e1e5090a2d252f193e84b2729df86c9baf68a62f313ccc97833906b5188"
+metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"

@@ -1,0 +1,10 @@
+# Distant Horizons: Startwerte des Modpacks (niedrige Last). Eigene Aenderungen bleiben beim Update erhalten.
+[client.advanced.graphics.quality]
+	lodChunkRenderDistanceRadius = 96
+
+[client.advanced.autoUpdater]
+	enableAutoUpdater = false
+
+[common.multiThreading]
+	numberOfThreads = 2
+	threadRunTimeRatio = 0.5

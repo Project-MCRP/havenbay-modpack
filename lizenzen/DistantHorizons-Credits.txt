@@ -1,0 +1,5 @@
+Distant Horizons 3.4.1 (Fabric, Minecraft 26.2)
+Autoren: James Seibel, Leonardo Amato, Cola, coolGi, Ran, Leetom, pshsh, Karnatour
+Lizenz: GNU Lesser General Public License v3.0 only (Text: DistantHorizons-LGPL-3.0.txt)
+Quelle: https://modrinth.com/mod/distanthorizons , https://gitlab.com/distant-horizons-team/distant-horizons/
+Das Modpack liefert die Jar nicht mit, sondern nur den Download-Link auf Modrinth (optional, Standard aus).
