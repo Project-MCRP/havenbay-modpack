@@ -66,16 +66,16 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.220.1.jar"
-hash = "7eb09a55d65a354f9647f59be235d4b0755620b4ceab54d86b84988a35619202"
+file = "mods/rp-client-0.223.0.jar"
+hash = "77f660eeb80b1c5dacc920d717c36dbab89d577b097322372ce8c300748f8db3"
 
 [[files]]
-file = "mods/rp-emotes-0.15.2.jar"
-hash = "c842d00561488d055e81fad13b1c1564bc51caa74d5854271e69d9c29fe36c69"
+file = "mods/rp-emotes-0.16.0.jar"
+hash = "2ff7bf7d0dfe642dedfadaf8fe38a7ec34ad41f88311bb14d97c521729d9c3f8"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "41569e93fa6348f337e1bd27597054e9324819332f928b4cd177738d6d2a940a"
+hash = "6aa768ab4d712ad122ce2a9c7c8ffd99b5bef2b765212287823430aefacb8ba9"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
@@ -104,7 +104,7 @@ preserve = true
 
 [[files]]
 file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.txt"
-hash = "fe1f5261b2f61197747840e150d5408195504947d690a9412d0ce03749da8454"
+hash = "645568a2aaa5d42e3b942532751c27b063c78632f245e0b6e244b86ac34be82e"
 preserve = true
 
 [[files]]
