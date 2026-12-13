@@ -79,7 +79,7 @@ hash = "8771a7ead37174d74183bf6ae68f4d88b6f61ac612fccd05d34c57a4950734d8"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "32513fcaf1a5bc88fcc9f60da3ea7226d9cb5c13428205fac288012419ef6a2d"
+hash = "df5e0073db07a2ac05172ec866e08a3afde270dd8cbfd5db93041b6cd4cb55bb"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
@@ -103,7 +103,7 @@ preserve = true
 
 [[files]]
 file = "servers.dat"
-hash = "4702f149ee53fce6bb388c5830596f088035322d488c1e56d30072856845544d"
+hash = "bf2c105e8cfe3eb692dd798005aabfbdebcd92e8f55a1751e11a1af9d422f54a"
 preserve = true
 
 [[files]]
