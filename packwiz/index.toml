@@ -74,8 +74,8 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.259.0.jar"
-hash = "c2619436460dc408e1a00d834daa8b6bdd1ece7b5adea5187f677614a072cf3c"
+file = "mods/rp-client-0.261.0.jar"
+hash = "96dbaf773407a9b15097a0c7ca9e145e1585ae315560498c61038473129db2cd"
 
 [[files]]
 file = "mods/rp-emotes-0.19.0.jar"
@@ -83,7 +83,7 @@ hash = "8771a7ead37174d74183bf6ae68f4d88b6f61ac612fccd05d34c57a4950734d8"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "76623a8364fffab05a9edd2d9c3816826bcd1e8250047fa74a0e5028858921cc"
+hash = "b13768ed881005d4cd43ecf07913ef05e6d22765fa3a1efdeec0f686ef8c2429"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
