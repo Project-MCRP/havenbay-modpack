@@ -1,12 +1,12 @@
 name = "RP Neu"
 author = "JaHollTV"
-version = "0.31.23"
+version = "0.31.24"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8b29c4f8eb30f77ac5e08a7179b8fc37255859ea8f7d855296941b26cf45ef81"
+hash = "413f1003a5d8e4c23eeb553d3117f48ee2fa0fd3d5524b78c2da1b66d09d1d3e"
 
 [versions]
 minecraft = "26.2"
