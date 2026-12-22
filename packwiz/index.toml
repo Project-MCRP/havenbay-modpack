@@ -11,8 +11,12 @@ hash = "804ce6061ac1de0aa63aadb4d1058f8e654e595db43e8d4bbddd86f9133e595b"
 preserve = true
 
 [[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "515c1817a0372630cebfe5991062f70fbfd0691df72a2d0c8248121ed53873a3"
+
+[[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "7e04ed412960b1910688923acd8dc85786ca3e1c373cf5d78680d9a240a44af0"
+hash = "6df8272915ab159eac2dc1d7c84bde75ea096a47c218feb7c719c903ff23fbfe"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -74,16 +78,16 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.373.30.jar"
-hash = "1f7d6d3fbc35e0fcc356857b25d4e27cd53aeeceb793040f3d3b5ca7c01dff09"
+file = "mods/rp-client-0.399.1.jar"
+hash = "bcf0b915277f89604ba275b38fd378aedc65abe07bbecd72d076d97136aa1fc7"
 
 [[files]]
-file = "mods/rp-emotes-0.39.2.jar"
-hash = "e20c3f7091138d27512ebb1a725199cb47194fa994ed07ed34ca51b5db9e48b0"
+file = "mods/rp-emotes-0.47.0.jar"
+hash = "3a3a110eea50380c3d4a3fc2c7577c916f367f9c0adeda238c5a02dda825fce1"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "f8e45cc1111ff7140cf3f4f49e9425a85f7be9c5bcd7c4f8f9507d0a2ed835eb"
+hash = "6ef8629572f68f2e9f9fd6dd459e6222eb8b01d1b65a2a28d76fc48d67bc48ea"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
