@@ -78,8 +78,8 @@ hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.446.2.jar"
-hash = "d97324ec6a2e4cf088a94af3791bde3a5ca30a27af8e7f647f27323088d5be01"
+file = "mods/rp-client-0.446.3.jar"
+hash = "882bdc7442f089ebda785b331defb5705c93e37b96357ca705e297bf452d5422"
 
 [[files]]
 file = "mods/rp-emotes-0.48.0.jar"
