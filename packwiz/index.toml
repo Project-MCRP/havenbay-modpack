@@ -34,7 +34,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "bf4c261510bb37e6bb0399015bec8578d9ab158cd12c12e1957b749b0e97171a"
+hash = "14b47b9317d0db5efd788781d6d2d5313c5e63e077146fe1f9c634033f49ad30"
 metafile = true
 
 [[files]]
@@ -59,7 +59,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "7ec553b017a9c6b9611954835554720ba60b82fbcd593f049f2366ff876b13c8"
+hash = "18f8d70fb22f12f2bdc356daf8c0f5a06f3b219567704f2b41a8fa6058b84c3e"
 metafile = true
 
 [[files]]
@@ -74,20 +74,20 @@ metafile = true
 
 [[files]]
 file = "mods/player-animation-lib.pw.toml"
-hash = "10b1d69db8f27442bd2baa5b2d9cb84eea11398c111767204cf37e5b52cdc871"
+hash = "60d564aa1c223b06239d718b2181f03b4f9bece1a1e307a4c886f57135d66532"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.446.3.jar"
-hash = "882bdc7442f089ebda785b331defb5705c93e37b96357ca705e297bf452d5422"
+file = "mods/rp-client-0.462.0.jar"
+hash = "0ca32da4ce3e2521fcc1a1d2aae4d80cbadf62fc7af731dc1b94db3b7ae4bacd"
 
 [[files]]
-file = "mods/rp-emotes-0.48.0.jar"
-hash = "e009b1af7e7b5e298cad851a2a15246c26692ae1de53e4fa5ff010f5fcaf4b97"
+file = "mods/rp-emotes-0.52.0.jar"
+hash = "494465d720069543f76f478492aed3902dd2c5abdbd0ab5d9f78691aa3c79a7b"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "1fdd850f2da6abb1877a168a4ee2daa4d0376dca2958983002e09ecd88695177"
+hash = "f956d023bf83ad23ac53e337c8160a08d0396d23d4e23c14e7233ff63518007d"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
@@ -101,7 +101,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "c37759fe7416251640c61263b53ae3111739e5f5e11be633debb91a16ec3bbec"
+hash = "687032581f6b2f771c2e3aead4d2447f0ed11a44cb9b991d6f62e3eb1f343261"
 metafile = true
 
 [[files]]
