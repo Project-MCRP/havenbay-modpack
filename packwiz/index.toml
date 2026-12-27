@@ -2,12 +2,17 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "579f9478f3de38c4fcf20904a4e9f3ffe16634269fa6991854a61600b0523ed5"
+hash = "e5e3bc64477eee0d8c32093275311096101f44c2d9f95605180fa2d88c642081"
 preserve = true
 
 [[files]]
 file = "config/iris.properties"
 hash = "804ce6061ac1de0aa63aadb4d1058f8e654e595db43e8d4bbddd86f9133e595b"
+preserve = true
+
+[[files]]
+file = "config/modmenu.json"
+hash = "8889f708f4c2a443976d40ecdad7ea9efa07913e0cd928b42020ca174ae13e52"
 preserve = true
 
 [[files]]
@@ -78,16 +83,16 @@ hash = "60d564aa1c223b06239d718b2181f03b4f9bece1a1e307a4c886f57135d66532"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.466.4.jar"
-hash = "92d7d3c8344a40f20d2fc501b9caa55b789f81814941da6bb3c5b285c2ff0f43"
+file = "mods/rp-client-0.549.0.jar"
+hash = "a17a0137eeaf842c8ffbb47f06a3de77688f17e93af69e07f6397353bb237ec3"
 
 [[files]]
-file = "mods/rp-emotes-0.52.0.jar"
-hash = "494465d720069543f76f478492aed3902dd2c5abdbd0ab5d9f78691aa3c79a7b"
+file = "mods/rp-emotes-0.55.0.jar"
+hash = "46f6820d8d0eba112a1a5cab69ffee36cd87593e7973398dafe5f25b5c27aff9"
 
 [[files]]
 file = "mods/rp-modpack.jar"
-hash = "fb4b8c0b935a0b535ce8bfa783c96b0ea67c515cdd1d2397bac4e99efb983c4e"
+hash = "da409855795c4fd4dc6f66bc8778c9389c9b835edcb4de3882bd3f44ef633de1"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"

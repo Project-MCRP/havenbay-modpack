@@ -4,7 +4,16 @@
 
 [client.advanced.autoUpdater]
 	enableAutoUpdater = false
+	enableSilentUpdates = false
 
 [common.multiThreading]
 	numberOfThreads = 2
 	threadRunTimeRatio = 0.5
+
+# Der allgemeine Zeichner (ferne Wolken, Leuchtfeuerstrahlen) stuerzt mit Iris 1.11.4 ab.
+[client.advanced.graphics.genericRendering]
+	enableGenericRendering = false
+
+[common.logging.warning]
+	showLowMemoryWarningOnStartup = false
+	showGarbageCollectorWarning = false
