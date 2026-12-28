@@ -83,8 +83,8 @@ hash = "60d564aa1c223b06239d718b2181f03b4f9bece1a1e307a4c886f57135d66532"
 metafile = true
 
 [[files]]
-file = "mods/rp-client-0.561.0.jar"
-hash = "fa5e78fd9b81c7902a6e19594d44df836dec360ee1e840881d6af479c4cda25f"
+file = "mods/rp-client-0.562.0.jar"
+hash = "0d385fd57fc36d071b633ae82173ff6e21d79425d87b2d10460e1c2a414aee53"
 
 [[files]]
 file = "mods/rp-emotes-0.55.1.jar"
@@ -116,7 +116,7 @@ preserve = true
 
 [[files]]
 file = "servers.dat"
-hash = "bf2c105e8cfe3eb692dd798005aabfbdebcd92e8f55a1751e11a1af9d422f54a"
+hash = "e5aff7c9d013bd50ea383c1753286d134260037c1f18edda0d1787f4a5340260"
 preserve = true
 
 [[files]]
