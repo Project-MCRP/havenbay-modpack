@@ -15,7 +15,7 @@ key_key.rp-client.minimap_north:key.keyboard.unknown
 key_key.rp-client.funk_ptt:key.keyboard.left.alt
 key_key.rp-client.stimme:key.keyboard.x
 key_key.rp-client.funk_open:key.keyboard.v
-key_key.rp-client.megafon:key.mouse.5
+key_key.rp-client.megafon:key.keyboard.unknown
 key_key.rp-client.megafon_kb:key.keyboard.apostrophe
 key_key.rp-client.doc_cards:key.keyboard.semicolon
 key_key.rp-client.interact:key.keyboard.r
