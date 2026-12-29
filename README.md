@@ -6,7 +6,7 @@ Du brauchst **Minecraft Java Edition** (gekauftes Konto) und einen Launcher. Am 
 
 ## Prism Launcher (empfohlen, Auto-Update)
 1. Prism installieren: https://prismlauncher.org und mit dem Microsoft-Konto anmelden.
-2. **Instanz hinzufügen** → links **Importieren** → diesen Link einfügen → OK:
+2. **Instanz erstellen** → links **Importieren** → diesen Link in das Feld einfügen und erst danach **OK** klicken:
    `https://raw.githubusercontent.com/Project-MCRP/havenbay-modpack/main/rp-neu-prism.zip`
 3. Instanz starten. Beim ersten Start installiert ein kleines Fenster das Modpack. Optionale Mods einfach angehakt lassen. Fragt Prism nach Java, wähle „automatisch herunterladen“ (Java 25).
 4. Mehrspieler: Für die Closed Alpha nimmst du den obersten Eintrag **„Haven Bay“** (Adresse `play.havenbay.de`). Steht bei dir noch ein Eintrag „Haven Bay (Testserver)“, ist er nur für Tests gedacht.
