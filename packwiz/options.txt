@@ -5,6 +5,7 @@ entityDistanceScaling:1.0
 pauseOnLostFocus:false
 skipMultiplayerWarning:true
 lang:de_de
+renderClouds:"false"
 key_key.rp-client.open_phone:key.keyboard.t
 key_key.rp-client.phone_release:key.keyboard.tab
 key_key.chat:key.keyboard.slash
